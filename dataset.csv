@@ -1,0 +1,11 @@
+food,category,sugar,protein,fiber,fat,low_price_alt,high_price_alt,health_risk
+bread,carbohydrate,5,3,1,1,wheat_roti,multigrain_bread,high_carb
+jam,spread,12,0,0,0,peanut_butter,organic_fruit_spread,high_sugar
+rice,carbohydrate,1,4,1,0,brown_rice,quinoa,high_carb
+chicken,protein,0,25,0,6,boiled_egg,grilled_salmon,low_risk
+chips,snack,2,2,1,15,roasted_peanuts,baked_kale_chips,high_fat
+cake,dessert,20,4,1,10,fruit_yogurt,protein_bar,high_sugar
+milk,dairy,5,8,0,5,soy_milk,almond_milk,low_risk
+egg,protein,0,13,0,10,tofu,organic_egg,low_risk
+pizza,fast_food,8,12,2,15,vegetable_wrap,whole_wheat_pizza,high_fat
+burger,fast_food,9,15,2,18,grilled_sandwich,lean_beef_burger,high_fat
